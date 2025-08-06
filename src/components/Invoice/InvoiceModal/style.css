@@ -1,0 +1,537 @@
+/* 弹窗遮罩层 */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* 弹窗内容 */
+.modal-content {
+  position: relative;
+  background-color: white;
+  border-radius: 8px;
+  width: 624px;
+  height: 514px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-content.special-invoice {
+  height: 710px;
+}
+
+/* 弹窗头部 */
+.modal-header {
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-header h3 {
+  margin: 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: #999;
+  cursor: pointer;
+}
+
+/* 弹窗主体 */
+.modal-body {
+  padding: 12px 20px;
+  font-size: 14px;
+  color: #666;
+  overflow: visible;
+  flex: 1;
+}
+
+/* 弹窗底部 */
+.modal-footer {
+  text-align: right;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+/* 按钮样式 */
+.btn-default {
+  background-color: #f0f0f0;
+  border: 1px solid #d9d9d9;
+  color: #333;
+  padding: 0 18px;
+  height: 32px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  min-width: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-default:hover {
+  background-color: #fafafa;
+  border-color: #d9d9d9;
+}
+
+.btn-primary {
+  background-color: #f23030;
+  border: none;
+  color: white;
+  padding: 0 18px;
+  height: 32px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  min-width: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary:hover {
+  background-color: #ff4d4f;
+}
+
+/* 表单元素样式 */
+.form-item {
+  margin-bottom: 24px;
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+}
+
+.form-item label {
+  display: block;
+  margin-bottom: 0;
+  margin-right: 15px;
+  font-size: 14px;
+  color: #333;
+  white-space: nowrap;
+  width: 96px;
+  text-align: right;
+  padding-top: 11px;
+  flex-shrink: 0;
+}
+
+.required {
+  color: #f23030;
+  margin-right: 2px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 10px;
+  flex: 1;
+  margin-top: 2px;
+}
+
+.input-wrapper {
+  flex: 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.error-message {
+  color: #f23030;
+  font-size: 10px;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  line-height: 1;
+  position: absolute;
+  bottom: -15px;
+  left: 0;
+}
+
+.radio-button {
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 0 12px;
+  font-size: 14px;
+  cursor: pointer;
+  color: #333;
+  background-color: #f9f9f9;
+  transition: all 0.2s ease-in-out;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.radio-button:hover {
+  border-color: #ffccc7;
+  background-color: #fff7f7;
+}
+
+.radio-button.active {
+  background-color: #fff2f0;
+  border-color: #ffccc7;
+  color: #f23030;
+}
+
+.form-item input {
+  width: 100%;
+  height: 36px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 0 12px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.form-item input::placeholder {
+  color: #C2C4CC;
+  font-size: 14px;
+}
+
+.form-item input:focus {
+  border-color: #f23030;
+  outline: none;
+}
+
+.form-item input.error {
+  border-color: #f23030;
+}
+
+.error-message::before {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f23030;
+  color: white;
+  font-size: 17px;
+  margin-right: 4px;
+  font-weight: bold;
+}
+
+.error-message-placeholder {
+  display: none;
+}
+
+.invoice-note {
+  color: #666;
+  font-size: 14px;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 6px 0;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-left: 10px;
+  font-weight: normal;
+}
+
+/* 步骤指示器样式 */
+.step-indicator {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  position: relative;
+  margin-left: 11%;
+  font-size: 14px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+  margin-right: 10px;
+}
+
+.step-number {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 10px;
+  position: relative;
+  z-index: 2;
+  margin-right: 5px;
+}
+
+/* 当步骤2激活时，步骤1显示对号 */
+.step-indicator .step:first-child .step-number {
+  background-color: #FFEBF1;
+}
+
+.step-indicator .step.completed .step-number::before {
+  content: "✓";
+  font-size: 12px;
+}
+
+.step.active .step-number {
+  background-color: #FF0F23;
+}
+
+.step-text {
+  font-size: 14px;
+  color:#888B94;
+}
+
+.step.active .step-text {
+  color: #1A1A1A;
+}
+
+.step-line {
+  width: 30px;
+  height: 1px;
+  background-color: #e0e0e0;
+  margin: 0 5px;
+  margin-left: -5px;
+}
+
+/* 当第二步激活时，连接线变为红色 */
+.step-indicator .step-line.active {
+  background-color: #f23030;
+}
+
+/* 发票类型Tab样式 */
+.invoice-tabs {
+  display: flex;
+  margin-bottom: 10px;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.invoice-tab {
+  height: 36px;
+  padding: 0 12px;
+  font-size: 14px;
+  cursor: pointer;
+  position: relative;
+  text-align: center;
+  margin-right: 8px;
+  color: #333;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #f7f7f7;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.invoice-tab:hover {
+  border-color: #ffccc7;
+  background-color: #fff7f7;
+}
+
+.invoice-tab.active {
+  color: white;
+  background-color: #f23030;
+  border-color: #f23030;
+  font-weight: bold;
+}
+
+.invoice-tab.active::after {
+  display: none;
+}
+
+.invoice-content {
+  display: none;
+}
+
+.invoice-content.active {
+  display: block;
+}
+
+.step-btn {
+  margin-right: 8px;
+}
+
+/* 发票信息按钮样式 */
+.invoice-info-button {
+  width: 1100px;
+  height: 106px;
+  margin: 0 auto;
+}
+
+.invoice-info-content {
+  width: 1068px;
+  height: 68px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.invoice-info-title {
+  width: 80px;
+  color: #1A1A1A;
+  font-family: PingFang SC;
+  font-size: 20px;
+  font-weight: Semibold;
+  line-height: 20px;
+  letter-spacing: 0px;
+  display: flex;
+  align-items: center;
+}
+
+.invoice-info-notice {
+  width: 72px;
+  height: 16px;
+  font-size: 14px;
+  color: #888B94;
+  line-height: 16px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.notice-arrow {
+  width: 12px;
+  height: 12px;
+  margin-left: 4px;
+}
+
+.invoice-info-details {
+  width: 1068px;
+  height: 14px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.invoice-type {
+  font-size: 14px;
+  color: #505259;
+  line-height: 14px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  letter-spacing: 0px;
+  text-align: right;
+}
+
+.invoice-edit {
+  font-size: 14px;
+  color: #888B94;
+  line-height: 14px;
+  cursor: pointer;
+}
+
+.invoice-edit:hover {
+  color: #f23030;
+}
+
+/* 开票须知弹窗样式 */
+.notice-modal-content {
+  width: 624px;
+  height: 482px;
+  border-radius: 8px;
+  background: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+}
+
+.notice-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+}
+
+.notice-modal-header h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.notice-modal-body {
+  padding: 12px 20px;
+  font-size: 14px;
+  color: #666;
+  overflow: visible;
+  flex: 1;
+}
+
+.notice-content {
+  width: 576px;
+  height: 152px;
+  margin: 0 auto;
+}
+
+.notice-content h3 {
+  font-size: 14px;
+  color: #1A1A1A;
+  margin: 0 0 12px 0;
+  font-weight: 500;
+  font-family: PingFang SC;
+  line-height: 14px;
+  letter-spacing: 0px;
+}
+
+.notice-content p {
+  margin: 0;
+  line-height: 18px;
+  font-size: 12px;
+  color: #505259;
+  font-family: PingFang SC;
+  font-weight: 400;
+  letter-spacing: 0px;
+}
+
+.notice-content a {
+  color: #0073FF;
+  text-decoration: none;
+  cursor: pointer;
+  font-family: PingFang SC;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0px;
+}
+
+.notice-content a:hover {
+  text-decoration: underline;
+}
+
+.notice-modal-footer {
+  padding: 16px 24px;
+  text-align: right;
+}
+
+.notice-close-button {
+  background-color: #f23030;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  height: 36px;
+  font-size: 14px;
+  cursor: pointer;
+  font-family: PingFang SC;
+  min-width: 80px;
+}
+
+.notice-close-button:hover {
+  background-color: #ff4d4f;
+}

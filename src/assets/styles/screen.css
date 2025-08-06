@@ -1,0 +1,174 @@
+/* 小屏幕设备 */
+@media (max-width: 1280px) {
+  .skeletonScreen {
+    width: 1008px;
+  }
+}
+
+/* 中等屏幕设备 */
+@media (min-width: 1281px) and (max-width: 1540px) {
+  .skeletonScreen {
+    width: 1264px;
+  }
+}
+
+/* 大屏幕设备 */
+@media (min-width: 1541px) {
+  .skeletonScreen {
+    width: 1520px;
+  }
+}
+.skeletonScreen {
+  width: 1520px;
+  position: relative;
+  margin: 0 auto;
+  padding: 16px;
+}
+.skeletonScreen .screen_search {
+  width: 888px;
+  height: 70px;
+  border-radius: 8px;
+  background: #f9f9f9;
+  margin: 0 auto 24px;
+}
+.skeletonScreen .screen_top {
+  height: 196px;
+  border-radius: 16px;
+  background: #fff;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+.skeletonScreen .screen_top .top_title {
+  width: 66px;
+  height: 20px;
+  background: #f6f6f6;
+  margin: 14px 0;
+}
+.skeletonScreen .screen_top .top_center {
+  height: 140px;
+  border-radius: 12px;
+  background: #f9f9f9;
+  margin-top: 8px;
+}
+.skeletonScreen .screen_goods {
+  padding: 16px;
+  background: #fff;
+  border-radius: 16px;
+  display: flex;
+}
+.skeletonScreen .screen_goods .screen_goods_center {
+  flex: 1;
+  padding: 0 16px 0 0;
+}
+.skeletonScreen .screen_goods .screen_goods_center .titleCen {
+  width: 66px;
+  height: 20px;
+  background: #f6f6f6;
+  margin: 14px 0;
+}
+.skeletonScreen .screen_goods .screen_goods_center .filter {
+  display: flex;
+  justify-content: space-between;
+  margin: 14px 0;
+}
+.skeletonScreen .screen_goods .screen_goods_center .filter .left {
+  width: 638px;
+  height: 20px;
+  background: #f6f6f6;
+}
+.skeletonScreen .screen_goods .screen_goods_center .filter .right {
+  width: 226px;
+  height: 20px;
+  background: #f6f6f6;
+}
+.skeletonScreen .screen_goods .screen_goods_center .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: #fff;
+  border-radius: 16px;
+  margin-top: 16px;
+}
+.skeletonScreen .screen_goods .screen_goods_center .container .screen_goods_item {
+  width: 248px;
+  /* display: flex;
+  flex: 0 1 auto;
+  align-items: center;
+  justify-content: center; */
+  box-sizing: border-box;
+  border-radius: 20px;
+}
+.skeletonScreen .screen_goods .screen_goods_center .container .screen_goods_item > .img {
+  width: 240px;
+  height: 240px;
+  border-radius: 16px;
+  background: #f6f6f6;
+  margin-bottom: 12px;
+}
+.skeletonScreen .screen_goods .screen_goods_center .container .screen_goods_item .title {
+  width: 224px;
+  height: 20px;
+  background: #f6f6f6;
+  margin-bottom: 6px;
+}
+.skeletonScreen .screen_goods .screen_goods_center .container .screen_goods_item .subTitle {
+  width: 224px;
+  height: 20px;
+  background: #f6f6f6;
+  margin-bottom: 12px;
+}
+.skeletonScreen .screen_goods .screen_goods_center .container .screen_goods_item .price {
+  width: 88px;
+  height: 20px;
+  background: #f6f6f6;
+  margin-bottom: 12px;
+}
+.skeletonScreen .screen_goods .screen_goods_center .container .screen_goods_item .des {
+  width: 126px;
+  height: 20px;
+  background: #f6f6f6;
+}
+
+.skeletonScreen .screen_goods .screen_siderBar {
+  width: 240px;
+  padding: 16px 0;
+  border-radius: 8px;
+  background: #ffffff;
+  position: relative;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+}
+
+.skeletonScreen .screen_goods .screen_siderBar .sideBarTitle .title {
+  width: 66px;
+  height: 20px;
+  margin: 0 0 14px 14px;
+  background: #f6f6f6;
+}
+.skeletonScreen .screen_goods .screen_siderBar .sideBarList {
+  padding: 0 0 0 16px;
+  border-left: 1px solid rgba(0, 0, 0, 0.058);
+}
+.skeletonScreen .screen_goods .screen_siderBar .sideBarList .sideBarItem {
+  width: 224px;
+  box-sizing: border-box;
+  border-radius: 20px;
+}
+.skeletonScreen .screen_goods .screen_siderBar .sideBarList .sideBarItem .img {
+  width: 224px;
+  height: 224px;
+  border-radius: 16px;
+  background: #f6f6f6;
+}
+.skeletonScreen .screen_goods .screen_siderBar .sideBarList .sideBarItem .title {
+  width: 224px;
+  height: 20px;
+  background: #f6f6f6;
+  margin-top: 12px;
+}
+.skeletonScreen .screen_goods .screen_siderBar .sideBarList .sideBarItem .subTitle {
+  width: 88px;
+  height: 20px;
+  background: #f6f6f6;
+  margin-top: 12px;
+}
